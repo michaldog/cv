@@ -20,8 +20,8 @@ One of the founding members of Ofiniti, which spun out of DNV to build **FuelBos
 Leading an engineering division of around 40 people across six teams, with overall responsibility for engineering strategy. The division is structured around Team Topologies principles: stream-aligned product teams supported by enabling and platform teams, with two direct Engineering Managers. Teams span Poland, the Netherlands, Germany, Singapore, Vietnam and Indonesia. Alongside the formal role, I act as the main cloud architect and as product owner for all integrations.
 
 - Driving technical strategy and architectural direction across a multi-tenant, event-sourced SOA platform handling real-time vessel scheduling, bunkering nominations, and high-value fuel transactions at enterprise scale; authored the multi-year engineering vision and roadmap
-- Leading the engineering side of the Teqplay acquisition: consolidated two GitHub enterprises, formed a shared DevOps team across both companies, and now aligning tooling and infrastructure across Azure and AWS
-- Main cloud architect for the Azure platform: own its architecture and direction, and cut non-production Azure spend by about a third in five months
+- Leading the engineering side of the Teqplay acquisition: bringing two engineering organisations together through a shared DevOps team and common tooling and infrastructure practices across Azure and AWS
+- Main cloud architect for the Azure platform: own its architecture and direction, and oversee cloud costs with a strong track record of keeping spend stable or reducing it
 - Product owner for all integrations: own the direction and architecture of the public API and of cross-tenant data integrations with major enterprise third parties across commodities, maritime logistics, and compliance
 - Made AI-assisted engineering standard practice, with centrally managed agent instructions, shared Claude Code skills, and automated code review across service repositories
 - Oversee security across all engineering teams, making sure it is taken seriously and stays a constant priority in how we design, build, and run the platform
