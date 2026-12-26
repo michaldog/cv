@@ -15,7 +15,7 @@ A personal CV published as a static site on GitHub Pages. No build step, no depe
 
 - Preview: open `index.html` in a browser (or `python3 -m http.server` from the repo root).
 - Deploy: push to `gh-pages`. That branch is both the default branch and the deployed branch, so every push goes live.
-- The PDF version is the browser's print output. The `@media print` block in `index.html` restyles the page for A4 (the sidebar becomes a header band, nav and print button are hidden, roles avoid page breaks). Any layout change needs checking in print preview as well as at desktop width and below the 740px mobile breakpoint.
+- The PDF version is the browser's print output. The `@media print` block in `index.html` restyles the page for A4 (the sidebar becomes a header band, nav and print button are hidden, roles can split across pages, but paragraphs, bullets and headings stay intact). Any layout change needs checking in print preview as well as at desktop width and below the 740px mobile breakpoint.
 - Colours and fonts are CSS custom properties in `:root`. Reuse them rather than adding new literal values.
 
 ## Content lives in two places

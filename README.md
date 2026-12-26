@@ -17,13 +17,15 @@ Engineering leader with a background as a full-stack developer and architect. I'
 
 One of the founding members of Ofiniti, which spun out of DNV to build **FuelBoss** — a mission-critical SaaS platform for maritime bunkering and fuel operations, serving several of the world's largest oil majors. Joined as the first software engineer, designed and built the majority of the backend and cloud infrastructure, and have since grown into the engineering leadership role.
 
-Responsible for engineering strategy across 22 engineers structured around Team Topologies principles: three stream-aligned product teams, one enablers team, and an external platform/SRE team. Engineering teams span Norway, Poland, Vietnam, Germany and Singapore, with two direct Engineering Managers. Operating with full day-to-day autonomy across timezones.
+Responsible for engineering strategy and a group of around 40 people in six teams, structured around Team Topologies principles: stream-aligned product teams supported by enabling and platform teams, with two direct Engineering Managers. Teams span Poland, the Netherlands, Germany, Singapore, Vietnam and Indonesia. Alongside the formal role, I act as the main cloud architect and as product owner for all integrations.
 
-- Driving technical strategy and architectural direction across a multi-tenant, event-sourced SOA platform handling real-time vessel scheduling, bunkering nominations, and high-value fuel transactions at enterprise scale
-- Evolved the engineering organisation from a consultancy-based setup into a Team Topologies–structured model with dedicated stream-aligned teams, enabling faster flow and clearer ownership
-- Scaled hiring and onboarding across timezones; established engineering culture, async collaboration norms, and EM capability in Poland and Singapore
-- Led architecture for cross-tenant data integrations with major enterprise third parties across commodities, maritime logistics, and compliance
-- Championed adoption of AI-assisted engineering workflows — agentic coding, automated review, and spec-driven development — to raise throughput and consistency across teams
+- Driving technical strategy and architectural direction across a multi-tenant, event-sourced SOA platform handling real-time vessel scheduling, bunkering nominations, and high-value fuel transactions at enterprise scale; authored the multi-year engineering vision and roadmap
+- Leading the engineering side of the Teqplay acquisition: consolidated two GitHub enterprises, formed a shared DevOps team across both companies, and now aligning tooling and infrastructure across Azure and AWS
+- Main cloud architect for the Azure platform: oversaw a live production Kubernetes cluster migration and a move to managed observability, and cut non-production Azure spend by about a third in five months
+- Product owner for all integrations: own the direction and architecture of the public API and of cross-tenant data integrations with major enterprise third parties across commodities, maritime logistics, and compliance
+- Made AI-assisted engineering standard practice, with centrally managed agent instructions, shared Claude Code skills, and automated code review across service repositories
+- Strengthened platform security through centralised security logging (SIEM), passwordless service authentication, and independent penetration testing
+- Evolved the engineering organisation from a consultancy-based setup into dedicated, Team Topologies–structured teams with clear ownership; scaled hiring, onboarding, and EM capability across timezones
 
 *Stack: .NET/C#, PostgreSQL (NoSQL / Event sourcing), Azure, Terraform, React/TypeScript, AKS, GitOps, Claude Code*
 
@@ -59,6 +61,15 @@ Senior consultant and architect on large-scale enterprise solutions across insur
 *Oslo, Norway · 2000 – 2011 · 11 years*
 
 Senior .NET consultant at ITverket (notable engagements: Sunnaas sykehus, Skuld, If Skadeforsikring Waypoint, FNO) and software developer at N3Sport.
+
+---
+
+## Skills
+
+- **Leadership:** Engineering strategy, organisation design (Team Topologies), hiring, developing Engineering Managers, post-acquisition integration
+- **Architecture:** Distributed systems, event sourcing, service-oriented architecture, API and integration design
+- **Cloud & platform:** Azure, Kubernetes (AKS), Terraform, GitOps, CI/CD, observability, cost optimisation, ISO 27001
+- **AI-assisted engineering:** Claude Code, agent skills and instructions, automated code review, spec-driven development
 
 ---
 
